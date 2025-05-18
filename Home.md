@@ -79,7 +79,7 @@ Se creó un **release oficial** con los siguientes datos:
 - **Archivo adjunto:** `.zip` del proyecto 
 
 * [**Release**](https://github.com/isinning1/MISW4403-Parcial-Library-API/releases/tag/v1.0.0)
-* [**Backup Archivo ZIP**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/Ea5sToIqHpRLkA8AWblIVigBHsUJFNivFW-CaLG43WTcmg?e=TBKB7n)
+* [**Backup Archivo ZIP**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EUu3mQgtMShEqFOEUvFCdToBGNwjZAdJ-4sA9cAoeiWkZA?e=gFd6w0)
 ---
 
 ## 6. Validaciones importantes
