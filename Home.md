@@ -61,11 +61,12 @@ Incluyen:
 - Pruebas de errores como ID inválido, formatos incorrectos y asociaciones inexistentes
 
 Se adjuntó también el archivo de entorno:
-- `parcial-api-env.postman_environment.json`
+- `API Library Env.postman_environment.json` https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/main/Collections/API%20Library%20Env.postman_environment.json
 
-* [**Bibliotecas**]](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/v1.0.0/Collections/Bibliotecas.postman_collection.json)
+* [**Bibliotecas**](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/v1.0.0/Collections/Bibliotecas.postman_collection.json)
 * [**Libros**](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/v1.0.0/Collections/Libros.postman_collection.json)
 * [**Biblioteca-Libro**](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/v1.0.0/Collections/Bibliotecas-Libros.postman_collection.json)
+* [**API Library Env.postman_environment.json**](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/main/Collections/API%20Library%20Env.postman_environment.json)
 ---
 
 ## 5. Release en GitHub
@@ -78,7 +79,7 @@ Se creó un **release oficial** con los siguientes datos:
 - **Archivo adjunto:** `.zip` del proyecto 
 
 * [**Release**](https://github.com/isinning1/MISW4403-Parcial-Library-API/releases/tag/v1.0.0)
-* [**Backup Archivo ZIP**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/Ea5sToIqHpRLkA8AWblIVigBHsUJFNivFW-CaLG43WTcmg?e=FyvAyR)
+* [**Backup Archivo ZIP**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/Ea5sToIqHpRLkA8AWblIVigBHsUJFNivFW-CaLG43WTcmg?e=TBKB7n)
 ---
 
 ## 6. Validaciones importantes
