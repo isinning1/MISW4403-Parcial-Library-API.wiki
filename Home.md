@@ -61,7 +61,7 @@ Incluyen:
 - Pruebas de errores como ID inválido, formatos incorrectos y asociaciones inexistentes
 
 Se adjuntó también el archivo de entorno:
-- `API Library Env.postman_environment.json` https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/main/Collections/API%20Library%20Env.postman_environment.json
+- [`API Library Env.postman_environment.json`](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/main/Collections/API%20Library%20Env.postman_environment.json)
 
 * [**Bibliotecas**](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/v1.0.0/Collections/Bibliotecas.postman_collection.json)
 * [**Libros**](https://github.com/isinning1/MISW4403-Parcial-Library-API/blob/v1.0.0/Collections/Libros.postman_collection.json)
