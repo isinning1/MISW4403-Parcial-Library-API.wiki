@@ -1,7 +1,7 @@
 # Entrega Parcial Práctico – MISW4403
 
 
-Se documentan todos los elementos entregables correspondientes al **parcial práctico** del curso **MISW4403 – Diseño y Construcción de APIs**.
+**parcial práctico** del curso **MISW4403 – Diseño y Construcción de APIs**.
 
 ---
 
